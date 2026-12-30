@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: WpfTaskTracker.ViewModels
+  commentId: N:WpfTaskTracker.ViewModels
+  id: WpfTaskTracker.ViewModels
+  children:
+  - WpfTaskTracker.ViewModels.MainViewModel
+  langs:
+  - csharp
+  - vb
+  name: WpfTaskTracker.ViewModels
+  nameWithType: WpfTaskTracker.ViewModels
+  fullName: WpfTaskTracker.ViewModels
+  type: Namespace
+  assemblies:
+  - WpfTaskTracker
+references:
+- uid: WpfTaskTracker.ViewModels.MainViewModel
+  commentId: T:WpfTaskTracker.ViewModels.MainViewModel
+  href: WpfTaskTracker.ViewModels.MainViewModel.html
+  name: MainViewModel
+  nameWithType: MainViewModel
+  fullName: WpfTaskTracker.ViewModels.MainViewModel

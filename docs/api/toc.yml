@@ -1,0 +1,54 @@
+### YamlMime:TableOfContent
+items:
+- uid: WpfTaskTracker
+  name: WpfTaskTracker
+  type: Namespace
+  items:
+  - uid: WpfTaskTracker.App
+    name: App
+    type: Class
+  - uid: WpfTaskTracker.MainWindow
+    name: MainWindow
+    type: Class
+- uid: WpfTaskTracker.Infrastructure
+  name: WpfTaskTracker.Infrastructure
+  type: Namespace
+  items:
+  - uid: WpfTaskTracker.Infrastructure.JsonFileStorage
+    name: JsonFileStorage
+    type: Class
+  - uid: WpfTaskTracker.Infrastructure.Logger
+    name: Logger
+    type: Class
+  - uid: WpfTaskTracker.Infrastructure.RelayCommand
+    name: RelayCommand
+    type: Class
+- uid: WpfTaskTracker.Models
+  name: WpfTaskTracker.Models
+  type: Namespace
+  items:
+  - uid: WpfTaskTracker.Models.TaskItem
+    name: TaskItem
+    type: Class
+- uid: WpfTaskTracker.Services
+  name: WpfTaskTracker.Services
+  type: Namespace
+  items:
+  - uid: WpfTaskTracker.Services.TaskService
+    name: TaskService
+    type: Class
+- uid: WpfTaskTracker.UI
+  name: WpfTaskTracker.UI
+  type: Namespace
+  items:
+  - uid: WpfTaskTracker.UI.MainWindow
+    name: MainWindow
+    type: Class
+- uid: WpfTaskTracker.ViewModels
+  name: WpfTaskTracker.ViewModels
+  type: Namespace
+  items:
+  - uid: WpfTaskTracker.ViewModels.MainViewModel
+    name: MainViewModel
+    type: Class
+memberLayout: SamePage

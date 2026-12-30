@@ -1,0 +1,30 @@
+### YamlMime:ManagedReference
+items:
+- uid: WpfTaskTracker
+  commentId: N:WpfTaskTracker
+  id: WpfTaskTracker
+  children:
+  - WpfTaskTracker.App
+  - WpfTaskTracker.MainWindow
+  langs:
+  - csharp
+  - vb
+  name: WpfTaskTracker
+  nameWithType: WpfTaskTracker
+  fullName: WpfTaskTracker
+  type: Namespace
+  assemblies:
+  - WpfTaskTracker
+references:
+- uid: WpfTaskTracker.App
+  commentId: T:WpfTaskTracker.App
+  href: WpfTaskTracker.App.html
+  name: App
+  nameWithType: App
+  fullName: WpfTaskTracker.App
+- uid: WpfTaskTracker.MainWindow
+  commentId: T:WpfTaskTracker.MainWindow
+  href: WpfTaskTracker.MainWindow.html
+  name: MainWindow
+  nameWithType: MainWindow
+  fullName: WpfTaskTracker.MainWindow

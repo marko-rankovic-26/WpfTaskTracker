@@ -1,0 +1,41 @@
+### YamlMime:ManagedReference
+items:
+- uid: WpfTaskTracker.Models
+  commentId: N:WpfTaskTracker.Models
+  id: WpfTaskTracker.Models
+  children:
+  - WpfTaskTracker.Models.TaskItem
+  langs:
+  - csharp
+  - vb
+  name: WpfTaskTracker.Models
+  nameWithType: WpfTaskTracker.Models
+  fullName: WpfTaskTracker.Models
+  type: Namespace
+  assemblies:
+  - WpfTaskTracker
+references:
+- uid: WpfTaskTracker.Models.TaskItem
+  commentId: T:WpfTaskTracker.Models.TaskItem
+  parent: WpfTaskTracker.Models
+  href: WpfTaskTracker.Models.TaskItem.html
+  name: TaskItem
+  nameWithType: TaskItem
+  fullName: WpfTaskTracker.Models.TaskItem
+- uid: WpfTaskTracker.Models
+  commentId: N:WpfTaskTracker.Models
+  name: WpfTaskTracker.Models
+  nameWithType: WpfTaskTracker.Models
+  fullName: WpfTaskTracker.Models
+  spec.csharp:
+  - uid: WpfTaskTracker
+    name: WpfTaskTracker
+  - name: .
+  - uid: WpfTaskTracker.Models
+    name: Models
+  spec.vb:
+  - uid: WpfTaskTracker
+    name: WpfTaskTracker
+  - name: .
+  - uid: WpfTaskTracker.Models
+    name: Models

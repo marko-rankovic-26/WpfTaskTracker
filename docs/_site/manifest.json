@@ -1,0 +1,299 @@
+{
+  "docfx_version": "2.82.0+313077c44426d596596696a799f0d672bf347920",
+  "source_base_path": "C:/Users/mrankovic826m5/source/repos/WpfTaskTracker/docs",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WpfTaskTracker.App.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WpfTaskTracker.App.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WpfTaskTracker.App",
+      "Summary": "<p sourcefile=\"api/WpfTaskTracker.App.yml\" sourcestartlinenumber=\"1\">Interaction logic for App.xaml</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WpfTaskTracker.Infrastructure.JsonFileStorage.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WpfTaskTracker.Infrastructure.JsonFileStorage.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WpfTaskTracker.Infrastructure.JsonFileStorage",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WpfTaskTracker.Infrastructure.Logger.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WpfTaskTracker.Infrastructure.Logger.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WpfTaskTracker.Infrastructure.Logger",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WpfTaskTracker.Infrastructure.RelayCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WpfTaskTracker.Infrastructure.RelayCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WpfTaskTracker.Infrastructure.RelayCommand",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WpfTaskTracker.Infrastructure.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WpfTaskTracker.Infrastructure.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WpfTaskTracker.Infrastructure",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WpfTaskTracker.MainWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WpfTaskTracker.MainWindow.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WpfTaskTracker.MainWindow",
+      "Summary": "<p sourcefile=\"api/WpfTaskTracker.MainWindow.yml\" sourcestartlinenumber=\"1\">Interaction logic for MainWindow.xaml</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WpfTaskTracker.Models.TaskItem.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WpfTaskTracker.Models.TaskItem.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WpfTaskTracker.Models.TaskItem",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WpfTaskTracker.Models.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WpfTaskTracker.Models.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WpfTaskTracker.Models",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WpfTaskTracker.Services.TaskService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WpfTaskTracker.Services.TaskService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WpfTaskTracker.Services.TaskService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WpfTaskTracker.Services.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WpfTaskTracker.Services.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WpfTaskTracker.Services",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WpfTaskTracker.UI.MainWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WpfTaskTracker.UI.MainWindow.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WpfTaskTracker.UI.MainWindow",
+      "Summary": "<p sourcefile=\"api/WpfTaskTracker.UI.MainWindow.yml\" sourcestartlinenumber=\"1\">MainWindow</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WpfTaskTracker.UI.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WpfTaskTracker.UI.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WpfTaskTracker.UI",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WpfTaskTracker.ViewModels.MainViewModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WpfTaskTracker.ViewModels.MainViewModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WpfTaskTracker.ViewModels.MainViewModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WpfTaskTracker.ViewModels.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WpfTaskTracker.ViewModels.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WpfTaskTracker.ViewModels",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WpfTaskTracker.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WpfTaskTracker.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WpfTaskTracker",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

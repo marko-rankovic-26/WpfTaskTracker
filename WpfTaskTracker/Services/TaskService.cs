@@ -10,6 +10,9 @@ namespace WpfTaskTracker.Services
         private readonly JsonFileStorage _storage = new JsonFileStorage();
         private readonly List<TaskItem> _tasks;
 
+        /// <summary>
+        /// Servis odgovora za upravljanje zadacima
+        /// </summary>
         public TaskService()
         {
             Logger.Info("TaskService initialized.");
@@ -22,6 +25,11 @@ namespace WpfTaskTracker.Services
             return _tasks;
         }
 
+        /// <summary>
+        /// Dodaje zadatak u JSON datoteku
+        /// </summary>
+        /// <param name="task">Zadatak</param>
+        /// <exception cref="InvalidOperationException">Baca se kada ne prodje validacija</exception>
         public void Add(TaskItem task)
         {
             Logger.Info($"Attempting to add task: {task?.Title}");
@@ -50,6 +58,9 @@ namespace WpfTaskTracker.Services
             _storage.Save(_tasks);
         }
 
+        /// <summary>
+        /// Cuva sve podatke, rucno, ako korisnik izabere opciju cuvanje
+        /// </summary>
         public void SaveAll()
         {
             Logger.Info("Manual save requested.");

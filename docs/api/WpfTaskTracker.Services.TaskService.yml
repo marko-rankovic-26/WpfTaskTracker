@@ -1,0 +1,576 @@
+### YamlMime:ManagedReference
+items:
+- uid: WpfTaskTracker.Services.TaskService
+  commentId: T:WpfTaskTracker.Services.TaskService
+  id: TaskService
+  parent: WpfTaskTracker.Services
+  children:
+  - WpfTaskTracker.Services.TaskService.#ctor
+  - WpfTaskTracker.Services.TaskService.Add(WpfTaskTracker.Models.TaskItem)
+  - WpfTaskTracker.Services.TaskService.GetAll
+  - WpfTaskTracker.Services.TaskService.SaveAll
+  langs:
+  - csharp
+  - vb
+  name: TaskService
+  nameWithType: TaskService
+  fullName: WpfTaskTracker.Services.TaskService
+  type: Class
+  source:
+    remote:
+      path: WpfTaskTracker/Services/TaskService.cs
+      branch: master
+      repo: https://github.com/marko-rankovic-26/WpfTaskTracker.git
+    id: TaskService
+    path: ../WpfTaskTracker/Services/TaskService.cs
+    startLine: 7
+  assemblies:
+  - WpfTaskTracker
+  namespace: WpfTaskTracker.Services
+  syntax:
+    content: public class TaskService
+    content.vb: Public Class TaskService
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: WpfTaskTracker.Services.TaskService.#ctor
+  commentId: M:WpfTaskTracker.Services.TaskService.#ctor
+  id: '#ctor'
+  parent: WpfTaskTracker.Services.TaskService
+  langs:
+  - csharp
+  - vb
+  name: TaskService()
+  nameWithType: TaskService.TaskService()
+  fullName: WpfTaskTracker.Services.TaskService.TaskService()
+  type: Constructor
+  source:
+    remote:
+      path: WpfTaskTracker/Services/TaskService.cs
+      branch: master
+      repo: https://github.com/marko-rankovic-26/WpfTaskTracker.git
+    id: .ctor
+    path: ../WpfTaskTracker/Services/TaskService.cs
+    startLine: 15
+  assemblies:
+  - WpfTaskTracker
+  namespace: WpfTaskTracker.Services
+  summary: Servis odgovora za upravljanje zadacima
+  example: []
+  syntax:
+    content: public TaskService()
+    content.vb: Public Sub New()
+  overload: WpfTaskTracker.Services.TaskService.#ctor*
+  nameWithType.vb: TaskService.New()
+  fullName.vb: WpfTaskTracker.Services.TaskService.New()
+  name.vb: New()
+- uid: WpfTaskTracker.Services.TaskService.GetAll
+  commentId: M:WpfTaskTracker.Services.TaskService.GetAll
+  id: GetAll
+  parent: WpfTaskTracker.Services.TaskService
+  langs:
+  - csharp
+  - vb
+  name: GetAll()
+  nameWithType: TaskService.GetAll()
+  fullName: WpfTaskTracker.Services.TaskService.GetAll()
+  type: Method
+  source:
+    remote:
+      path: WpfTaskTracker/Services/TaskService.cs
+      branch: master
+      repo: https://github.com/marko-rankovic-26/WpfTaskTracker.git
+    id: GetAll
+    path: ../WpfTaskTracker/Services/TaskService.cs
+    startLine: 21
+  assemblies:
+  - WpfTaskTracker
+  namespace: WpfTaskTracker.Services
+  syntax:
+    content: public IEnumerable<TaskItem> GetAll()
+    return:
+      type: System.Collections.Generic.IEnumerable{WpfTaskTracker.Models.TaskItem}
+    content.vb: Public Function GetAll() As IEnumerable(Of TaskItem)
+  overload: WpfTaskTracker.Services.TaskService.GetAll*
+- uid: WpfTaskTracker.Services.TaskService.Add(WpfTaskTracker.Models.TaskItem)
+  commentId: M:WpfTaskTracker.Services.TaskService.Add(WpfTaskTracker.Models.TaskItem)
+  id: Add(WpfTaskTracker.Models.TaskItem)
+  parent: WpfTaskTracker.Services.TaskService
+  langs:
+  - csharp
+  - vb
+  name: Add(TaskItem)
+  nameWithType: TaskService.Add(TaskItem)
+  fullName: WpfTaskTracker.Services.TaskService.Add(WpfTaskTracker.Models.TaskItem)
+  type: Method
+  source:
+    remote:
+      path: WpfTaskTracker/Services/TaskService.cs
+      branch: master
+      repo: https://github.com/marko-rankovic-26/WpfTaskTracker.git
+    id: Add
+    path: ../WpfTaskTracker/Services/TaskService.cs
+    startLine: 32
+  assemblies:
+  - WpfTaskTracker
+  namespace: WpfTaskTracker.Services
+  summary: Dodaje zadatak u JSON datoteku
+  example: []
+  syntax:
+    content: public void Add(TaskItem task)
+    parameters:
+    - id: task
+      type: WpfTaskTracker.Models.TaskItem
+      description: Zadatak
+    content.vb: Public Sub Add(task As TaskItem)
+  overload: WpfTaskTracker.Services.TaskService.Add*
+  exceptions:
+  - type: System.InvalidOperationException
+    commentId: T:System.InvalidOperationException
+    description: Baca se kada ne prodje validacija
+- uid: WpfTaskTracker.Services.TaskService.SaveAll
+  commentId: M:WpfTaskTracker.Services.TaskService.SaveAll
+  id: SaveAll
+  parent: WpfTaskTracker.Services.TaskService
+  langs:
+  - csharp
+  - vb
+  name: SaveAll()
+  nameWithType: TaskService.SaveAll()
+  fullName: WpfTaskTracker.Services.TaskService.SaveAll()
+  type: Method
+  source:
+    remote:
+      path: WpfTaskTracker/Services/TaskService.cs
+      branch: master
+      repo: https://github.com/marko-rankovic-26/WpfTaskTracker.git
+    id: SaveAll
+    path: ../WpfTaskTracker/Services/TaskService.cs
+    startLine: 63
+  assemblies:
+  - WpfTaskTracker
+  namespace: WpfTaskTracker.Services
+  summary: Cuva sve podatke, rucno, ako korisnik izabere opciju cuvanje
+  example: []
+  syntax:
+    content: public void SaveAll()
+    content.vb: Public Sub SaveAll()
+  overload: WpfTaskTracker.Services.TaskService.SaveAll*
+references:
+- uid: WpfTaskTracker.Services
+  commentId: N:WpfTaskTracker.Services
+  name: WpfTaskTracker.Services
+  nameWithType: WpfTaskTracker.Services
+  fullName: WpfTaskTracker.Services
+  spec.csharp:
+  - uid: WpfTaskTracker
+    name: WpfTaskTracker
+  - name: .
+  - uid: WpfTaskTracker.Services
+    name: Services
+  spec.vb:
+  - uid: WpfTaskTracker
+    name: WpfTaskTracker
+  - name: .
+  - uid: WpfTaskTracker.Services
+    name: Services
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: WpfTaskTracker.Services.TaskService.#ctor*
+  commentId: Overload:WpfTaskTracker.Services.TaskService.#ctor
+  href: WpfTaskTracker.Services.TaskService.html#WpfTaskTracker_Services_TaskService__ctor
+  name: TaskService
+  nameWithType: TaskService.TaskService
+  fullName: WpfTaskTracker.Services.TaskService.TaskService
+  nameWithType.vb: TaskService.New
+  fullName.vb: WpfTaskTracker.Services.TaskService.New
+  name.vb: New
+- uid: WpfTaskTracker.Services.TaskService.GetAll*
+  commentId: Overload:WpfTaskTracker.Services.TaskService.GetAll
+  href: WpfTaskTracker.Services.TaskService.html#WpfTaskTracker_Services_TaskService_GetAll
+  name: GetAll
+  nameWithType: TaskService.GetAll
+  fullName: WpfTaskTracker.Services.TaskService.GetAll
+- uid: System.Collections.Generic.IEnumerable{WpfTaskTracker.Models.TaskItem}
+  commentId: T:System.Collections.Generic.IEnumerable{WpfTaskTracker.Models.TaskItem}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<TaskItem>
+  nameWithType: IEnumerable<TaskItem>
+  fullName: System.Collections.Generic.IEnumerable<WpfTaskTracker.Models.TaskItem>
+  nameWithType.vb: IEnumerable(Of TaskItem)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of WpfTaskTracker.Models.TaskItem)
+  name.vb: IEnumerable(Of TaskItem)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: WpfTaskTracker.Models.TaskItem
+    name: TaskItem
+    href: WpfTaskTracker.Models.TaskItem.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: WpfTaskTracker.Models.TaskItem
+    name: TaskItem
+    href: WpfTaskTracker.Models.TaskItem.html
+  - name: )
+- uid: System.Collections.Generic.IEnumerable`1
+  commentId: T:System.Collections.Generic.IEnumerable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<T>
+  nameWithType: IEnumerable<T>
+  fullName: System.Collections.Generic.IEnumerable<T>
+  nameWithType.vb: IEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of T)
+  name.vb: IEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: System.InvalidOperationException
+  commentId: T:System.InvalidOperationException
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.invalidoperationexception
+  name: InvalidOperationException
+  nameWithType: InvalidOperationException
+  fullName: System.InvalidOperationException
+- uid: WpfTaskTracker.Services.TaskService.Add*
+  commentId: Overload:WpfTaskTracker.Services.TaskService.Add
+  href: WpfTaskTracker.Services.TaskService.html#WpfTaskTracker_Services_TaskService_Add_WpfTaskTracker_Models_TaskItem_
+  name: Add
+  nameWithType: TaskService.Add
+  fullName: WpfTaskTracker.Services.TaskService.Add
+- uid: WpfTaskTracker.Models.TaskItem
+  commentId: T:WpfTaskTracker.Models.TaskItem
+  parent: WpfTaskTracker.Models
+  href: WpfTaskTracker.Models.TaskItem.html
+  name: TaskItem
+  nameWithType: TaskItem
+  fullName: WpfTaskTracker.Models.TaskItem
+- uid: WpfTaskTracker.Models
+  commentId: N:WpfTaskTracker.Models
+  name: WpfTaskTracker.Models
+  nameWithType: WpfTaskTracker.Models
+  fullName: WpfTaskTracker.Models
+  spec.csharp:
+  - uid: WpfTaskTracker
+    name: WpfTaskTracker
+  - name: .
+  - uid: WpfTaskTracker.Models
+    name: Models
+  spec.vb:
+  - uid: WpfTaskTracker
+    name: WpfTaskTracker
+  - name: .
+  - uid: WpfTaskTracker.Models
+    name: Models
+- uid: WpfTaskTracker.Services.TaskService.SaveAll*
+  commentId: Overload:WpfTaskTracker.Services.TaskService.SaveAll
+  href: WpfTaskTracker.Services.TaskService.html#WpfTaskTracker_Services_TaskService_SaveAll
+  name: SaveAll
+  nameWithType: TaskService.SaveAll
+  fullName: WpfTaskTracker.Services.TaskService.SaveAll

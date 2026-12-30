@@ -1,0 +1,37 @@
+### YamlMime:ManagedReference
+items:
+- uid: WpfTaskTracker.Infrastructure
+  commentId: N:WpfTaskTracker.Infrastructure
+  id: WpfTaskTracker.Infrastructure
+  children:
+  - WpfTaskTracker.Infrastructure.JsonFileStorage
+  - WpfTaskTracker.Infrastructure.Logger
+  - WpfTaskTracker.Infrastructure.RelayCommand
+  langs:
+  - csharp
+  - vb
+  name: WpfTaskTracker.Infrastructure
+  nameWithType: WpfTaskTracker.Infrastructure
+  fullName: WpfTaskTracker.Infrastructure
+  type: Namespace
+  assemblies:
+  - WpfTaskTracker
+references:
+- uid: WpfTaskTracker.Infrastructure.JsonFileStorage
+  commentId: T:WpfTaskTracker.Infrastructure.JsonFileStorage
+  href: WpfTaskTracker.Infrastructure.JsonFileStorage.html
+  name: JsonFileStorage
+  nameWithType: JsonFileStorage
+  fullName: WpfTaskTracker.Infrastructure.JsonFileStorage
+- uid: WpfTaskTracker.Infrastructure.Logger
+  commentId: T:WpfTaskTracker.Infrastructure.Logger
+  href: WpfTaskTracker.Infrastructure.Logger.html
+  name: Logger
+  nameWithType: Logger
+  fullName: WpfTaskTracker.Infrastructure.Logger
+- uid: WpfTaskTracker.Infrastructure.RelayCommand
+  commentId: T:WpfTaskTracker.Infrastructure.RelayCommand
+  href: WpfTaskTracker.Infrastructure.RelayCommand.html
+  name: RelayCommand
+  nameWithType: RelayCommand
+  fullName: WpfTaskTracker.Infrastructure.RelayCommand

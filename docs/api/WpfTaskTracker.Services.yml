@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: WpfTaskTracker.Services
+  commentId: N:WpfTaskTracker.Services
+  id: WpfTaskTracker.Services
+  children:
+  - WpfTaskTracker.Services.TaskService
+  langs:
+  - csharp
+  - vb
+  name: WpfTaskTracker.Services
+  nameWithType: WpfTaskTracker.Services
+  fullName: WpfTaskTracker.Services
+  type: Namespace
+  assemblies:
+  - WpfTaskTracker
+references:
+- uid: WpfTaskTracker.Services.TaskService
+  commentId: T:WpfTaskTracker.Services.TaskService
+  href: WpfTaskTracker.Services.TaskService.html
+  name: TaskService
+  nameWithType: TaskService
+  fullName: WpfTaskTracker.Services.TaskService
